@@ -1,11 +1,11 @@
 n_revdeps,package,status
-244,reticulate,issue
-162,Rfast,issue
+242,reticulate,issue
+163,Rfast,issue
 72,geometry,fp
-68,cubature,issue
+67,cubature,issue
 40,mvnfast,issue
 38,bigmemory,issue
-31,minqa,email
+30,minqa,email
 29,Deriv,
 26,fixest,issue
 24,interp,email
@@ -22,8 +22,8 @@ n_revdeps,package,status
 11,text2vec,issue
 11,kohonen,email
 10,oce,issue
-10,rstpm2,issue
 10,bigstatsr,issue
+9,rstpm2,issue
 8,roptim,issue
 7,gaston,email
 7,ecp,email
@@ -61,7 +61,6 @@ n_revdeps,package,status
 1,rsparse,issue
 1,monolix2rx,
 1,RcppCWB,issue
-1,oem,issue
 0,fdaMixed,email
 0,imply,
 0,divest,issue
