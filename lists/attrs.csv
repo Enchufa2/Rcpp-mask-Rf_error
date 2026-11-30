@@ -1,6 +1,6 @@
 n_revdeps,package,status
 22,hypergeo,
-12,dqrng,email
+13,dqrng,email
 12,gRbase,email
 7,LambertW,email
 4,Peptides,email

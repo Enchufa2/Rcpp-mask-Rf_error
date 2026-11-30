@@ -1,16 +1,16 @@
 n_revdeps,package,status
 164,Rfast,pr
-40,mvnfast,pr
-31,minqa,email
+39,mvnfast,pr
+32,minqa,email
 29,imager,pr
 25,RcppGSL,fp
 24,interp,
-20,geiger,
-18,rugarch,
+19,geiger,
 17,Rvcg,
+17,rugarch,
 12,cellWise,
-11,Morpho,
 10,bigstatsr,
+10,Morpho,
 9,rstpm2,
 7,ecp,
 7,packcircles,
@@ -27,6 +27,7 @@ n_revdeps,package,status
 2,rmgarch,
 1,bigsparser,
 1,treestats,
+1,BigDataStatMeth,
 1,statgenIBD,
 1,OptimalBinningWoE,
 1,modsem,
@@ -37,7 +38,6 @@ n_revdeps,package,status
 0,geeVerse,
 0,jmotif,
 0,quadrupen,
-0,BigDataStatMeth,
 0,SelfControlledCaseSeries,
 0,ndl,
 0,greed,
