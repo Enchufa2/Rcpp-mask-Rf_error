@@ -1,8 +1,8 @@
 n_revdeps,package,status
-242,reticulate,fp
+240,reticulate,fp
 164,Rfast,issue
 72,geometry,fp
-66,cubature,issue
+65,cubature,issue
 39,mvnfast,issue
 37,bigmemory,issue
 32,minqa,email
@@ -20,14 +20,14 @@ n_revdeps,package,status
 12,kohonen,email
 12,cellWise,email
 11,text2vec,issue
+11,oce,issue
 10,bigstatsr,issue
-10,oce,issue
 10,Morpho,issue
 9,rstpm2,issue
 8,roptim,issue
 7,gaston,email
-7,ecp,email
 6,genieclust,issue
+6,ecp,email
 6,optmatch,issue
 5,RSNNS,issue
 4,GSE,email
