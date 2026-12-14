@@ -1,10 +1,10 @@
 n_revdeps,package,status
-164,Rfast,pr
+165,Rfast,pr
 39,mvnfast,pr
 32,minqa,email
 29,imager,pr
+25,interp,
 25,RcppGSL,fp
-24,interp,
 19,geiger,
 17,Rvcg,
 17,rugarch,
@@ -36,7 +36,6 @@ n_revdeps,package,status
 0,quantspec,
 0,simRestore,
 0,geeVerse,
-0,jmotif,
 0,quadrupen,
 0,SelfControlledCaseSeries,
 0,ndl,
